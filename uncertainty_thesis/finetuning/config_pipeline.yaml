@@ -1,0 +1,29 @@
+
+gpu: '0'
+
+pt_folder: ./weights/macho_1
+exp_name: 'sto_finetuning'
+data: './data/records_ACL/'
+subdataset: 'alcock'
+fold: '0'
+
+use_cls_token: true
+ue_type: 'sto_att'
+tau_1: 8
+tau_2: 10
+k_centroids: 5
+scheduler : true
+lr : 0.001
+patience : 20
+num_epochs : 1000
+debug: false
+spc: 10
+
+
+tf_data:
+  window_size: 200
+  probed: 1
+  rs: 0.1
+  same: 0.6
+  bs: 512
+  return_ids: false

@@ -1,0 +1,20 @@
+
+gpu: '0'
+
+
+data: './data/new_data/records'
+spc: '500'
+
+pt_folder: weights/macho_1
+clf: 'lstm_att'
+exp_name: 'classification_unfrozen'
+ue_type: 'h_sto_att'
+dataset: 'alcock'
+use_cls_token: false
+
+tf_data:
+  window_size: 200
+  probed: 1
+  rs: 0.2
+  bs: 512
+  return_ids: false 

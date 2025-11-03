@@ -1,0 +1,29 @@
+
+gpu: '0'
+
+pt_folder: ./weights/macho_1
+exp_name_ft: sto_finetuning
+
+data: './data/records_ACL/'
+subdataset: 'alcock'
+fold: '0'
+spc: '500'
+
+exp_name: 'classification_unfrozen'
+
+clf: 'lstm_att'
+use_cls_token: false
+astromer_unfrozen: true
+scheduler : false
+lr : 0.001
+patience : 40
+num_epochs : 1000
+debug: false
+
+tf_data:
+  window_size: 200
+  probed: 1
+  rs: 0
+  bs: 256
+  same: 0
+  return_ids: false

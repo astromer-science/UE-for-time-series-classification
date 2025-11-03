@@ -1,0 +1,28 @@
+
+gpu: '0'
+
+pt_folder: ./weights/macho_1
+exp_name_ft: FT_ACL
+
+data: './data/records_ACL/'
+subdataset: 'alcock'
+fold: '0'
+spc: '10'
+
+exp_name: 'CLF_ACL'
+
+clf: 'mlp_simple'
+debug: false
+T: 10
+query_strategy: bald
+num_samples: 120
+use_cls_token: true
+
+tf_data:
+  window_size: 200
+  probed: 1
+  rs: 0
+  bs: 512
+  same: 0
+  return_ids: true
+

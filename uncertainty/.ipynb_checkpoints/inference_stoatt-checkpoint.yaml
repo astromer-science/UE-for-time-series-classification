@@ -1,0 +1,17 @@
+
+gpu: '0'
+
+
+data: './data/records/records'
+spc: '500'
+
+pt_folder: weights/macho_1
+clf: 'lstm_att'
+exp_name: 'classification_unfrozen'
+ue_type: 'mcdp_last'
+
+tf_data:
+  window_size: 200
+  probed: 1
+  rs: 0.2
+  bs: 512

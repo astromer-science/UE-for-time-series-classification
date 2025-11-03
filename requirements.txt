@@ -1,0 +1,14 @@
+tensorboard_plugin_profile
+googledrivedownloader
+scikit-learn
+notebook==6.5.4
+graphviz
+seaborn
+tomli_w
+joblib
+pandas
+pydot
+tqdm
+wandb
+tomli
+toml
